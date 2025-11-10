@@ -29,4 +29,5 @@ miss_linear_dim: 256 #miss chars are projected to this dimension using a simple 
 num_layers: 2 #number of layers in RNN
 dropout: 0.3 #dropout
 batch_size: 4000 #batch size for training and testing
-epochs: 3000 #total no. of epochs to train
+epochs: 800 #total no. of epochs to train
+
